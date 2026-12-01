@@ -12,11 +12,11 @@ dependencies = [
     "pyproj>=3.7",
     "rasterio>=1.4",
     "shapely>=2.0",
-    "opencv-python-headless>=4.10",
+    "opencv-python-headless>=5.1.0.95",
     "av>=14",
     "pycolmap>=4.2",
     "laspy[lazrs]>=2.7.0",
-    "tomlkit>=0.13",
+    "tomlkit>=0.15.3",
     "manifold3d==3.5.5",
 ]
 
@@ -26,7 +26,7 @@ Issues = "https://github.com/populii/domus/issues"
 Changelog = "https://github.com/populii/domus/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
-plans = ["pdfplumber>=0.11"]
+plans = ["pdfplumber>=0.11.11"]
 ifc = ["ifcopenshell>=0.9.0.post1"]
 shots = ["playwright>=1.65.2"]     # domus shots: Playwright drives its own Chromium (uv run playwright install chromium)
 
@@ -35,9 +35,9 @@ domus = "domus.app.cli:main"
 
 [dependency-groups]
 dev = [
-    "import-linter>=2.1",
+    "import-linter>=2.17",
     "pytest>=8",
-    "ruff>=0.8",
+    "ruff>=0.17.6",
 ]
 
 [build-system]
