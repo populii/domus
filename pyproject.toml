@@ -6,18 +6,18 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.13"
 dependencies = [
-    "numpy>=2.1",
+    "numpy>=2.6.0",
     "scipy>=1.14",
     "pillow>=11",
     "pyproj>=3.7",
     "rasterio>=1.4",
     "shapely>=2.0",
     "opencv-python-headless>=5.1.0.95",
-    "av>=14",
+    "av>=19.1.0",
     "pycolmap>=4.2",
     "laspy[lazrs]>=2.7.0",
     "tomlkit>=0.15.3",
-    "manifold3d==3.5.5",
+    "manifold3d==4.0.0",
 ]
 
 [project.urls]
@@ -28,16 +28,16 @@ Changelog = "https://github.com/populii/domus/blob/main/CHANGELOG.md"
 [project.optional-dependencies]
 plans = ["pdfplumber>=0.11.11"]
 ifc = ["ifcopenshell>=0.9.0.post1"]
-shots = ["playwright>=1.65.2"]     # domus shots: Playwright drives its own Chromium (uv run playwright install chromium)
+shots = ["playwright>=1.66.1"]     # domus shots: Playwright drives its own Chromium (uv run playwright install chromium)
 
 [project.scripts]
 domus = "domus.app.cli:main"
 
 [dependency-groups]
 dev = [
-    "import-linter>=2.17",
+    "import-linter>=2.18",
     "pytest>=8",
-    "ruff>=0.17.6",
+    "ruff>=0.17.8",
 ]
 
 [build-system]
